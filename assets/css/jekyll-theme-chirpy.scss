@@ -14,23 +14,27 @@
 
 /* append your custom style below */
 
-html[data-bs-theme='light'] {
+:root[data-bs-theme='light'] {
   --main-bg: #f8fafc;
   --text-color: #172b3a;
   --link-color: #00564f;
   --sidebar-bg: #163047;
   --sidebar-muted-color: #dceaf2;
   --sidebar-active-color: #ffffff;
+  --sidebar-hover-bg: #24475f;
+  --site-subtitle-color: #dceaf2;
   --site-title-color: #ffffff;
 }
 
-html[data-bs-theme='dark'] {
+:root[data-bs-theme='dark'] {
   --main-bg: #101d2a;
   --text-color: #e5eef6;
   --link-color: #82e2cf;
   --sidebar-bg: #163047;
   --sidebar-muted-color: #dceaf2;
   --sidebar-active-color: #ffffff;
+  --sidebar-hover-bg: #24475f;
+  --site-subtitle-color: #dceaf2;
   --site-title-color: #ffffff;
 }
 

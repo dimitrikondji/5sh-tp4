@@ -77,7 +77,7 @@ Ouvrez <http://127.0.0.1:4000/5sh-tp4/>. Les [Commandes PocketBase](https://gith
 
 ## Personnalisation du thème
 
-`assets/css/jekyll-theme-chirpy.scss` définit la palette et applique DM Sans au texte et IBM Plex Mono au code. `_data/origin/cors.yml` charge les deux polices.
+`assets/css/jekyll-theme-chirpy.scss` définit la palette et applique DM Sans au texte et IBM Plex Mono au code. `_data/origin/cors.yml` charge les deux polices. Le pictogramme de multimètre se trouve dans `assets/img/favicons/`.
 
 | Usage | Texte | Fond | Contraste WCAG |
 |---|---|---|---|
@@ -86,7 +86,8 @@ Ouvrez <http://127.0.0.1:4000/5sh-tp4/>. Les [Commandes PocketBase](https://gith
 | Texte sombre | `#E5EEF6` | `#101D2A` | 14.53:1 |
 | Liens en mode sombre | `#82E2CF` | `#101D2A` | 11.15:1 |
 | Navigation latérale | `#DCEAF2` | `#163047` | 11.04:1 |
-| Navigation active | `#FFFFFF` | `#163047` | 13.57:1 |
+| Titre du site | `#FFFFFF` | `#163047` | 13.57:1 |
+| Navigation active | `#FFFFFF` | `#24475F` | 9.81:1 |
 
 ## Contrôle qualité
 
