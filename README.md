@@ -115,9 +115,7 @@ flowchart TD
 
 PocketBase et Chirpy sont distribués sous licence MIT. Voir les licences de [PocketBase](https://github.com/pocketbase/pocketbase/blob/v0.40.6/LICENSE.md) et de [Chirpy](https://github.com/cotes2020/jekyll-theme-chirpy/blob/v7.6.0/LICENSE).
 
-## Utilisation de l'IA
 
-ChatGPT a contribué à la préparation des essais locaux, à la rédaction en français, à la structure Diátaxis et à la configuration du blogue. Les résultats d'API présentés proviennent d'une exécution de PocketBase 0.40.6 avec deux comptes fictifs. Les commandes PowerShell sont la transcription des vérifications réalisées sur Linux.
 
 ## Sources
 
