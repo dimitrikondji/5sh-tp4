@@ -121,8 +121,6 @@ J’ai utilisé ChatGPT pour me guider dans certains réalisations et m'explique
 
 ## Sources
 
-## Sources
-
 - [PocketBase v0.40.6](https://github.com/pocketbase/pocketbase/releases/tag/v0.40.6)
 - [PocketBase — Règles d'accès et filtres](https://pocketbase.io/docs/api-rules-and-filters/)
 - [PocketBase — Migrations JavaScript](https://pocketbase.io/docs/js-migrations/)
