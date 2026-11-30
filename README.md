@@ -113,7 +113,7 @@ flowchart TD
 
 ## Licences et crédits
 
-PocketBase et Chirpy sont distribués sous licence MIT. Voir les licences de [PocketBase](https://github.com/pocketbase/pocketbase/blob/v0.40.6/LICENSE.md) et de [Chirpy](https://github.com/cotes2020/jekyll-theme-chirpy/blob/v7.6.0/LICENSE).
+PocketBase et Chirpy sont distribués sous licence MIT. Voir les licences de [PocketBase](https://raw.githubusercontent.com/pocketbase/pocketbase/v0.40.6/LICENSE.md) et de [Chirpy](https://raw.githubusercontent.com/cotes2020/jekyll-theme-chirpy/v7.6.0/LICENSE).
 
 ## Utilisation de l'IA
 
